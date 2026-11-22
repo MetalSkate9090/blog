@@ -10,8 +10,22 @@ body {
 }
 
 header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   background: #24467b;
   padding: 12px 32px;
+}
+
+header nav a {
+  color: #ffffff;
+  margin-left: 16px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  text-decoration: underline;
 }
 
 .marca {
@@ -31,6 +45,10 @@ main {
   padding: 0 16px;
   flex: 1;
   box-sizing: border-box;
+}
+
+h1 {
+  color: #24467b;
 }
 
 .publicacion {
@@ -55,14 +73,60 @@ main {
   font-size: 14px;
 }
 
+.formulario label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.helptext {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.errorlist {
+  color: #b91c1c;
+  margin: 0 0 4px;
+  padding-left: 20px;
+}
+
+.boton {
+  background: #24467b;
+  color: #ffffff;
+  border: 0;
+  border-radius: 6px;
+  padding: 8px 20px;
+  margin-right: 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.boton-peligro {
+  background: #b91c1c;
+}
+
+.acciones a,
 .volver {
-  display: inline-block;
-  margin-top: 12px;
+  margin-right: 16px;
   color: #24467b;
   font-weight: 600;
   text-decoration: none;
 }
 
+.acciones a:hover,
 .volver:hover {
   text-decoration: underline;
 }
